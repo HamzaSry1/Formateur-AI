@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+
+# SQLite database (regenerated + reseeded on startup)
+*.db
+*.db-shm
+*.db-wal
+
+# User-specific
+*.user
+.vs/
+
+# Rider
+.idea/
+
+# Secrets (API keys live here, never committed)
+appsettings.*.local.json
+appsettings.Local.json

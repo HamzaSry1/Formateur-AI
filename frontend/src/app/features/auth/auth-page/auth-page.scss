@@ -1,0 +1,110 @@
+.auth {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+}
+
+/* ---- Brand panel ---- */
+.brand-panel {
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+  background: linear-gradient(150deg, #4f46e5, #8b5cf6 48%, #ec4899);
+  display: flex;
+  align-items: center;
+  padding: 56px;
+}
+.brand-bg { position: absolute; inset: 0; }
+.blob { position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.5; }
+.b1 { width: 380px; height: 380px; background: #22d3ee; top: -80px; right: -60px; }
+.b2 { width: 320px; height: 320px; background: #f472b6; bottom: -100px; left: -40px; }
+.brand-content { position: relative; z-index: 1; max-width: 440px; }
+.logo-row { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 40px; color: #fff; }
+.logo {
+  width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center;
+  background: rgba(255, 255, 255, 0.18); backdrop-filter: blur(6px);
+}
+.logo .material-icons-round { font-size: 26px; }
+.name { font-family: var(--font-display); font-weight: 800; font-size: 1.3rem; }
+.brand-content h1 { font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1.1; }
+.brand-content > p { margin: 18px 0 28px; font-size: 1.05rem; line-height: 1.6; opacity: 0.92; }
+.perks { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+.perks li { display: flex; align-items: center; gap: 12px; font-weight: 500; }
+.perks .material-icons-round {
+  width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center;
+  background: rgba(255, 255, 255, 0.16); font-size: 19px;
+}
+
+/* ---- Form panel ---- */
+.form-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+  background: var(--bg);
+  background-image: var(--bg-accent);
+}
+.card {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.mobile-logo { display: none; align-items: center; gap: 10px; margin-bottom: 8px; }
+.mobile-logo .logo { background: var(--gradient-brand); }
+.mobile-logo .name { color: var(--text); }
+
+.card h2 { font-size: 1.7rem; }
+.sub { margin: -8px 0 4px; }
+
+.alert {
+  display: flex; align-items: center; gap: 8px;
+  padding: 11px 14px; border-radius: var(--radius-sm);
+  background: rgba(239, 68, 68, 0.12); border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #ef4444; font-size: 0.88rem; font-weight: 500;
+}
+.alert .material-icons-round { font-size: 19px; }
+
+.field { display: flex; flex-direction: column; gap: 7px; }
+.lbl { font-size: 0.85rem; font-weight: 600; color: var(--text-muted); }
+.input {
+  display: flex; align-items: center; gap: 10px;
+  padding: 0 14px; height: 50px;
+  border-radius: 12px; border: 1px solid var(--border);
+  background: var(--surface);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.input:focus-within { border-color: var(--brand-2); box-shadow: 0 0 0 4px color-mix(in srgb, var(--brand-2) 16%, transparent); }
+.input.invalid { border-color: #ef4444; }
+.input .material-icons-round { color: var(--text-faint); font-size: 20px; }
+.input input {
+  flex: 1; border: none; background: transparent; outline: none;
+  color: var(--text); font-family: var(--font-sans); font-size: 0.96rem;
+}
+.hint-err { font-size: 0.78rem; color: #ef4444; }
+
+.submit {
+  height: 50px !important;
+  margin-top: 4px;
+  font-size: 1rem !important;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+
+.demo {
+  display: flex; align-items: center; gap: 8px;
+  padding: 10px 14px; border-radius: var(--radius-sm);
+  background: var(--surface-2); border: 1px dashed var(--border-strong);
+  font-size: 0.82rem;
+}
+.demo .material-icons-round { font-size: 17px; color: var(--brand-2); }
+
+.switch { text-align: center; font-size: 0.9rem; margin: 4px 0 0; }
+.switch a { color: var(--brand-2); font-weight: 700; }
+
+/* ---- Responsive ---- */
+@media (max-width: 860px) {
+  .auth { grid-template-columns: 1fr; }
+  .brand-panel { display: none; }
+  .mobile-logo { display: flex; }
+}
