@@ -13,71 +13,74 @@ answer learners' questions **out loud**. Built as a full-stack project:
 
 ## 📸 Screens
 
-> Screenshots live in [`docs/screenshots/`](./docs/screenshots). Save each image with the
-> filename shown below and it renders here.
+> Images are served from `raw.githubusercontent.com/HamzaSry1/Formateur-AI/**main**/…`.
+> Save each screenshot into [`docs/screenshots/`](./docs/screenshots) with the exact **lowercase**
+> filename below (GitHub is case-sensitive), then commit &amp; push.
+>
+> If your default branch is `master` (not `main`), do one find-and-replace: `/main/` → `/master/`.
 
 ### 🏠 Home &nbsp;·&nbsp; `public`
 Animated hero — *"Welcome to Formateur AI — learn from AI trainers, out loud."* — with live stats,
 the category grid and featured formations.
 
-![Home](docs/screenshots/home.png)
+![Home](https://raw.githubusercontent.com/HamzaSry1/Formateur-AI/main/docs/screenshots/IndexPage.png)
 
 ### 📚 Categories &nbsp;·&nbsp; `public`
 *Explore Categories* — browse the four fields (Marketing digital, Software development,
 Network &amp; security, Finance) as gradient cards showing each formation count.
 
-![Categories](docs/screenshots/categories.png)
+![Categories](https://raw.githubusercontent.com/HamzaSry1/Formateur-AI/main/docs/screenshots/CategoriePage.png)
 
 ### 🎓 Formations &nbsp;·&nbsp; `public`
 *Browse Formations* — filter courses by category and difficulty; each card shows the AI trainer,
 level, duration and tech stack.
 
-![Formations](docs/screenshots/formations.png)
+![Formations](https://raw.githubusercontent.com/HamzaSry1/Formateur-AI/main/docs/screenshots/FormationsPages.png)
 
 ### 📖 Formation detail &nbsp;·&nbsp; `public`
 Objectives (*What you'll learn*), technologies, prerequisites and sessions — plus the
 **AI-trainer panel** with **Start AI session**.
 
-![Formation detail](docs/screenshots/formation-detail.png)
+![Formation detail](https://raw.githubusercontent.com/HamzaSry1/Formateur-AI/main/docs/screenshots/MySessionPages.png)
 
 ### 🤖 AI Trainers &nbsp;·&nbsp; `public`
 The Anam.ai avatar trainers (Alice, Bob, Carole, David) with bio, expertise, avatar model
 and the courses each one teaches.
 
-![AI Trainers](docs/screenshots/trainers.png)
+![AI Trainers](https://raw.githubusercontent.com/HamzaSry1/Formateur-AI/main/docs/screenshots/TrainerPage.png)
 
 ### 🗣️ Live AI session &nbsp;·&nbsp; `sign-in`
 The **real Anam.ai avatar streaming live** — *"Listening — just speak"* — with mic mute /
 end-call controls and a live conversation transcript.
 
-![Live AI avatar session](docs/screenshots/ai-session.png)
+![Live AI avatar session](https://raw.githubusercontent.com/HamzaSry1/Formateur-AI/main/docs/screenshots/TrainerSpekingPage.png)
 
 ### 👥 Sessions &nbsp;·&nbsp; `sign-in`
 *Learning Sessions* — active sessions, average progress and enrolled-learner stats, with a
 progress bar per running class.
 
-![Sessions](docs/screenshots/sessions.png)
+![Sessions](https://raw.githubusercontent.com/HamzaSry1/Formateur-AI/main/docs/screenshots/SessionPage.png)
 
 ### 🎒 My Courses &nbsp;·&nbsp; `sign-in`
 The signed-in learner's dashboard: overall-progress ring and enrolled sessions (empty state shown).
 
-![My Courses](docs/screenshots/my-courses.png)
+![My Courses](https://raw.githubusercontent.com/HamzaSry1/Formateur-AI/main/docs/screenshots/SessionFormatioPage.png)
 
 ### 🛡️ Admin panel &nbsp;·&nbsp; `admin`
 *Manage everything* — tabbed CRUD for Categories, Formations, AI Trainers, Sessions and Users
 (tables + create/edit dialogs + delete).
 
-![Admin panel](docs/screenshots/admin.png)
+![Admin panel](https://raw.githubusercontent.com/HamzaSry1/Formateur-AI/main/docs/screenshots/PanelAdminPage.png)
 
 ### 🔐 Login &nbsp;·&nbsp; `public`
 Split-screen sign-in (email **or** username), with demo credentials shown.
 
-![Login](docs/screenshots/login.png)
+![Login](https://raw.githubusercontent.com/HamzaSry1/Formateur-AI/main/docs/screenshots/LoginPage.png)
 
 ### 📝 Register &nbsp;·&nbsp; `public`
 Create-account split screen.
 
-![Register](docs/screenshots/register.png)
+![Register](https://raw.githubusercontent.com/HamzaSry1/Formateur-AI/main/docs/screenshots/RegisterPage.png)
 
 ---
 
